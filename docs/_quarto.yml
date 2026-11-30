@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-revealjs-tabset
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-tabset social card: the extension name and the \"extension\" badge over the line \"Navigate tabsets with keyboard controls in slides\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-tabset: the name over the line 'Step through tabs with the arrow keys and print each tab on its own PDF page.', with the type revealjs-plugin under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-tabset social card: the extension name and the \"extension\" badge over the line \"Navigate tabsets with keyboard controls in slides\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-tabset: the name over the line 'Step through tabs with the arrow keys and print each tab on its own PDF page.', with the type revealjs-plugin under a thin line."
   # The Quarto project root is docs/, so without this the "Edit this page" links
   # point at the repository root and 404.
   repo-subdir: docs
