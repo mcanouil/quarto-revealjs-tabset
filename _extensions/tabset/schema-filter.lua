@@ -3,10 +3,10 @@
 --- @copyright 2026 Mickaël Canouil
 --- @author Mickaël Canouil
 ---
---- Checks the document configuration under `extensions.tabset` and the
---- attributes of each `Div` against the extension schema. The rest of the
---- extension is a Reveal.js plugin that runs in the browser, so this is the
---- only place a fault is seen while the document is built.
+--- Checks the attributes of each `Div` and each slide heading against the
+--- extension schema. The rest of the extension is a Reveal.js plugin that runs
+--- in the browser, so this is the only place a fault is seen while the
+--- document is built.
 
 --- Extension name constant
 local EXTENSION_NAME = 'tabset'
@@ -28,11 +28,11 @@ local function check_options(meta)
   return meta
 end
 
---- Check the attributes of a `Div` against the group of each of its classes.
+--- Check the attributes of an element against the group of each of its classes.
 --- The element is returned unchanged: this pass reports only.
---- @param el pandoc.Div The element
+--- @param el pandoc.Div|pandoc.Header The element
 --- @return nil
-local function check_div(el)
+local function check_element(el)
   checker:element(el)
 end
 
@@ -42,5 +42,5 @@ end
 --- `Div` handler placed there never sees it.
 --- @type table
 return {
-  { Meta = check_options, Div = check_div }
+  { Meta = check_options, Div = check_element, Header = check_element }
 }
