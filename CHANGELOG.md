@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.6.0 (2026-12-01)
+
 - feat: Check the attributes of a tabset and of a slide against the extension schema, and report a value it does not accept. The deck must name `tabset` under `filters:` as well as under `revealjs-plugins:` for the check to run.
 
 ## 1.5.0 (2026-11-10)
