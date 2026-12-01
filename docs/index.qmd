@@ -6,26 +6,45 @@ authors:
   - name: "Mickaël CANOUIL, _Ph.D._"
     orcid: "0000-0002-3396-4549"
     url: "https://mickael.canouil.fr"
+page-layout: full
+title-block-style: none
+toc: false
+anchor-sections: false
 ---
 
-Quarto's `.panel-tabset` is a good way to put three versions of the same thing on one page.
-On a slide it is awkward: the tabs are there, and stepping through a talk with the arrow keys does not reach them, so the speaker has to leave the keyboard and click.
+::: {.atelier-landing}
 
-`tabset` steps through the tabs with the arrow keys.
-A tab arrives when the arrow keys reach it, and the fragments written inside a tab arrive with that tab, in document order.
-A PDF export gives each tab its own page.
-Quarto's `tabset-fragments` option does the same work, and the extension steps aside when it is on.
+::: {.atelier-hero .centred}
 
-## Installation
+::: {.atelier-hero-text}
 
-```bash
+[Reveal.js plugin]{.atelier-eyebrow}
+
+# RevealJS Tabset
+
+[Quarto tabsets that work on slides.]{.atelier-lead}
+
+::: {.atelier-actions}
+
+[Get started](#quick-start){.btn .btn-primary .btn-lg}
+[See the examples](examples.qmd){.btn .btn-outline-primary .btn-lg}
+
+:::
+
+::: {.panel-tabset}
+
+## Terminal
+
+```{.bash filename="Terminal"}
 quarto add {{< var extension.reference >}}
 ```
 
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
-Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
+## Quarto Wizard
+
+Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
 
 ::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
 
@@ -34,6 +53,22 @@ Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto
 [VSCodium](vscodium://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in VSCodium using the Quarto Wizard extension."}
 
 :::
+
+:::
+
+:::
+
+:::
+
+:::
+
+Quarto's `.panel-tabset` is a good way to put three versions of the same thing on one page.
+On a slide it is awkward: the tabs are there, and stepping through a talk with the arrow keys does not reach them, so the speaker has to leave the keyboard and click.
+
+`tabset` steps through the tabs with the arrow keys.
+A tab arrives when the arrow keys reach it, and the fragments written inside a tab arrive with that tab, in document order.
+A PDF export gives each tab its own page.
+Quarto's `tabset-fragments` option does the same work, and the extension steps aside when it is on.
 
 ## Quick start
 
