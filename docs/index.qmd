@@ -42,6 +42,8 @@ format:
   revealjs: default
 revealjs-plugins:
   - tabset
+filters:
+  - tabset
 ```
 
 Then write tabsets as you would anywhere in Quarto:

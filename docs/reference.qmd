@@ -11,7 +11,12 @@ format:
   revealjs: default
 revealjs-plugins:
   - tabset
+filters:
+  - tabset
 ```
+
+The `filters:` entry is optional and changes nothing in the deck.
+Quarto expands a contributed filter only from a `filters:` entry, so `revealjs-plugins:` on its own leaves out the check that reports a tabset attribute the schema does not accept, such as `tab-active="x"`.
 
 Tabsets are written exactly as they are anywhere in Quarto.
 
