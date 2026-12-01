@@ -11,6 +11,8 @@ format:
     incremental: true
 revealjs-plugins:
   - tabset
+filters:
+  - tabset
 ---
 
 # Introduction
@@ -44,6 +46,8 @@ Add to your document YAML:
 format:
   revealjs: default
 revealjs-plugins:
+  - tabset
+filters:
   - tabset
 ```
 

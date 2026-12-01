@@ -12,6 +12,18 @@ quarto add mcanouil/quarto-revealjs-tabset@1.5.0
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
+## Schema check
+
+The extension can check tabset attributes while the deck is built, for example a `tab-active` that is not a whole number.
+Quarto runs the check only when the deck names `tabset` under `filters:` as well as under `revealjs-plugins:`.
+
+```yaml
+revealjs-plugins:
+  - tabset
+filters:
+  - tabset
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-revealjs-tabset/>: the attributes and classes, the fragment order, the PDF behaviour, the relation to Quarto's `tabset-fragments` option, and a deck to step through.

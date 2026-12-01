@@ -8,6 +8,8 @@ format:
     slide-number: true
 revealjs-plugins:
   - tabset
+filters:
+  - tabset
 ---
 
 ## A tabset
