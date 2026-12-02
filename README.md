@@ -12,6 +12,15 @@ quarto add mcanouil/quarto-revealjs-tabset@1.6.0
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
+## Turning the plugin off
+
+Set `enabled: false` under `revealjs-tabset` in the front matter of a deck, and the plugin does nothing in that deck.
+
+```yaml
+revealjs-tabset:
+  enabled: false
+```
+
 ## Schema check
 
 The extension can check tabset attributes while the deck is built, for example a `tab-active` that is not a whole number.

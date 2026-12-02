@@ -1,0 +1,22 @@
+---
+title: "Enabled fixture"
+format:
+  revealjs:
+    revealjs-plugins:
+      - tabset
+filters:
+  - tabset
+---
+
+## Tabs
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::

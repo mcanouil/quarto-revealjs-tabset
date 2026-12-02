@@ -20,6 +20,21 @@ Quarto expands a contributed filter only from a `filters:` entry, so `revealjs-p
 
 Tabsets are written exactly as they are anywhere in Quarto.
 
+## Turning the plugin off
+
+The plugin reads its switch from the `revealjs-tabset` key.
+Set `enabled: false` in the front matter of one deck, and the plugin does nothing in that deck.
+A tabset then works as Quarto makes it.
+
+```yaml
+revealjs-tabset:
+  enabled: false
+```
+
+The key defaults to `true`.
+A value set in `_quarto.yml` applies to every deck of the project, and a deck can override it.
+When the deck names `tabset` under `filters:`, the attribute check does not run on a deck where the plugin is off.
+
 ## Attributes and classes
 
 | Attribute | Written on | Description |

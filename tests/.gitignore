@@ -1,0 +1,5 @@
+*.html
+*_files/
+/.quarto/
+**/*.quarto_ipynb
+node_modules/

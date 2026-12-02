@@ -10,3 +10,5 @@ contributes:
     - name: RevealJsTabset
       script:
         - tabset.js
+      config:
+        revealjsTabset: {}

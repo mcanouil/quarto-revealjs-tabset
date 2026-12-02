@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- feat: Add the `enabled` switch under `revealjs-tabset`.
+  Set `enabled: false` in a deck and the plugin does nothing there.
+  The attribute check also stays quiet on that deck.
+
 ## 1.6.0 (2026-12-01)
 
 - feat: Check the attributes of a tabset and of a slide against the extension schema, and report a value it does not accept. The deck must name `tabset` under `filters:` as well as under `revealjs-plugins:` for the check to run.

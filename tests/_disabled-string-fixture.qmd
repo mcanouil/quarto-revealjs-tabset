@@ -1,0 +1,24 @@
+---
+title: "Disabled string fixture"
+format:
+  revealjs:
+    revealjs-plugins:
+      - tabset
+filters:
+  - tabset
+revealjs-tabset:
+  enabled: "False"
+---
+
+## Tabs
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
