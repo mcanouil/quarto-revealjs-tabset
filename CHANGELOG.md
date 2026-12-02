@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.7.0 (2026-12-02)
+
 - feat: Add the `enabled` switch under `revealjs-tabset`.
   Set `enabled: false` in a deck and the plugin does nothing there.
   The attribute check also stays quiet on that deck.
