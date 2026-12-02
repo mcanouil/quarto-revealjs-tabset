@@ -1,0 +1,24 @@
+---
+title: "Disabled fixture"
+format:
+  revealjs:
+    revealjs-plugins:
+      - tabset
+filters:
+  - tabset
+revealjs-tabset:
+  enabled: false
+---
+
+## Tabs
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
