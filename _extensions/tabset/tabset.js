@@ -313,6 +313,16 @@ window.RevealJsTabset = function () {
     return states;
   }
 
+  // The attribute opts out unless its value is false, no, off or 0.
+  function skipsPdfClone(page) {
+    const section = page.querySelector("section[" + kSkipPdfClone + "]");
+    if (!section) {
+      return false;
+    }
+    const value = section.getAttribute(kSkipPdfClone).trim().toLowerCase();
+    return ["false", "no", "off", "0"].indexOf(value) === -1;
+  }
+
   function printPages(deck) {
     const config = deck.getConfig();
     const pages = Array.from(deck.getRevealElement().querySelectorAll(".pdf-page"));
@@ -327,7 +337,7 @@ window.RevealJsTabset = function () {
         });
         return;
       }
-      if (page.querySelector("section[" + kSkipPdfClone + "]")) {
+      if (skipsPdfClone(page)) {
         tabsets.forEach(function (tabset) {
           applyTabState(tabset, 0);
         });
