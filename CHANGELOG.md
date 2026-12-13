@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: Treat `tabset-skip-pdf-clone="false"` as off.
+
 ## 1.7.0 (2026-12-02)
 
 - feat: Add the `enabled` switch under `revealjs-tabset`.

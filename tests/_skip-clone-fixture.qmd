@@ -1,0 +1,75 @@
+---
+title: "Skip clone fixture"
+format:
+  revealjs:
+    pdf-separate-fragments: false
+    revealjs-plugins:
+      - tabset
+filters:
+  - tabset
+---
+
+## Slide 1 {tabset-skip-pdf-clone="true"}
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 2 {tabset-skip-pdf-clone=""}
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 3 {tabset-skip-pdf-clone="false"}
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 4 {tabset-skip-pdf-clone="False"}
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 5 {tabset-skip-pdf-clone="NO"}
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::

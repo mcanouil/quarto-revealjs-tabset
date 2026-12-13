@@ -9,6 +9,7 @@ project:
     - _enabled-fixture.qmd
     - _disabled-fixture.qmd
     - _disabled-string-fixture.qmd
+    - _skip-clone-fixture.qmd
 
 revealjs-tabset:
   enabled: true
