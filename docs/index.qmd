@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -70,6 +71,27 @@ A tab arrives when the arrow keys reach it, and the fragments written inside a t
 A PDF export gives each tab its own page.
 Quarto's `tabset-fragments` option does the same work, and the extension steps aside when it is on.
 
+## See it in action
+
+The sample is one slide with a tabset of three tabs.
+The clip presses the right arrow key four times: the second tab opens, its two lines arrive one at a time, and the third tab opens.
+
+{{< clip assets/gallery/tabset-clip.mp4 poster=assets/gallery/tabset-poster.png autoplay loop >}}
+
+Each press of the arrow key reaches one state of the slide.
+
+::: {layout-ncol=2}
+
+![Summary tab](assets/gallery/tabset-revealjs-summary.png){group="revealjs" fig-alt="A slide titled Three ways to read a release, with three tabs, Summary, Changes and Upgrade. The Summary tab is open and reads: A short release with one new option and two fixes." width="1280" height="720" loading="lazy"}
+
+![Changes tab](assets/gallery/tabset-revealjs-changes.png){group="revealjs" fig-alt="The same slide after one press of the right arrow key: the Changes tab is open and its panel is still empty." width="1280" height="720" loading="lazy"}
+
+![Lines of the tab](assets/gallery/tabset-revealjs-fragments.png){group="revealjs" fig-alt="The same slide after two more presses: the Changes tab shows its two lines, Adds the tab-active attribute, and Fixes the order of the fragments." width="1280" height="720" loading="lazy"}
+
+![Upgrade tab](assets/gallery/tabset-revealjs-upgrade.png){group="revealjs" fig-alt="The same slide after the fourth press: the Upgrade tab is open and reads: Run quarto update extension mcanouil/quarto-revealjs-tabset and render again." width="1280" height="720" loading="lazy"}
+
+:::
+
 ## Quick start
 
 ```yaml
@@ -97,7 +119,7 @@ Then write tabsets as you would anywhere in Quarto:
 
 The [preview deck](preview.html) is built by this site: press the arrow keys and the tabs arrive in turn.
 
-![](preview.html){.embed-art loading="lazy" title="A deck with tabsets as fragments" style="--atelier-embed-art-ratio: 1.78;"}
+![](preview.html){.embed-art .nolightbox loading="lazy" title="A deck with tabsets as fragments" fig-alt="The live preview deck, whose slides hold tabsets that open one tab at a time as the arrow keys are pressed." style="--atelier-embed-art-ratio: 1.78;"}
 
 See the [Reference](reference.qmd) for every attribute, and the [Examples](examples.qmd) for the source behind the deck.
 

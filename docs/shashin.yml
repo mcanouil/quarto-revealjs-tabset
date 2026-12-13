@@ -1,0 +1,64 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-revealjs-tabset"
+inputs:
+  - _samples
+  - ../_extensions/tabset
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: tabset-clip
+    source: _output/tabset.html
+    kind: video
+    viewport: {width: 960, height: 540}
+    aria-label: "The right arrow key steps through the tabs of a slide and the fragments inside them."
+    description: "A slide titled Three ways to read a release shows a tabset with three tabs, Summary, Changes and Upgrade, and the Summary tab is open. The viewer presses the right arrow key once, and the Changes tab opens with no text yet. Two more presses bring in the lines of the tab one at a time: Adds the tab-active attribute, then Fixes the order of the fragments. A fourth press opens the Upgrade tab. No on-screen control is shown, and the key presses are not drawn."
+    steps:
+      - wait: 1000
+      - press: ArrowRight
+      - wait: 1400
+      - press: ArrowRight
+      - wait: 1400
+      - press: ArrowRight
+      - wait: 1400
+      - press: ArrowRight
+      - wait: 1800
+  - name: tabset-poster
+    source: _output/tabset.html
+    kind: revealjs
+    target: "#/tabs"
+    viewport: {width: 960, height: 540}
+  - name: tabset-revealjs-summary
+    source: _output/tabset.html
+    kind: revealjs
+    target: "#/tabs"
+    viewport: {width: 1280, height: 720}
+  - name: tabset-revealjs-changes
+    source: _output/tabset.html
+    kind: revealjs
+    target: "#/tabs"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: ArrowRight
+  - name: tabset-revealjs-fragments
+    source: _output/tabset.html
+    kind: revealjs
+    target: "#/tabs"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: ArrowRight
+      - press: ArrowRight
+      - press: ArrowRight
+  - name: tabset-revealjs-upgrade
+    source: _output/tabset.html
+    kind: revealjs
+    target: "#/tabs"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: ArrowRight
+      - press: ArrowRight
+      - press: ArrowRight
+      - press: ArrowRight
