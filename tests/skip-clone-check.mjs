@@ -5,8 +5,10 @@ import { serveDeck } from "./serve.mjs";
 //
 // The fixture sets `pdf-separate-fragments: false`, so a slide with a
 // two-tab tabset prints as two PDF pages unless it opts out. The first two
-// slides ("true" and the bare attribute) opt out and print as one page. The
+// slides ("true" and an empty value) opt out and print as one page. The
 // last three ("false", "False", "NO") do not and print as two pages.
+// The second slide uses `=""` because Pandoc reads a bare
+// `{tabset-skip-pdf-clone}` on a heading as text, not as an attribute.
 
 const [target] = process.argv.slice(2);
 if (!target) {
@@ -21,8 +23,16 @@ const page = await browser.newPage();
 const errors = [];
 page.on("pageerror", (error) => errors.push(error.message));
 await page.goto(`${url}?print-pdf`);
-await page.waitForFunction(() => document.querySelector(".pdf-page"));
-await page.waitForTimeout(2500);
+// The title page plus the expected pages of the five slides. On a timeout the
+// check still reports the count of each slide.
+const totalPages = 1 + expected.reduce((a, b) => a + b, 0);
+await page
+  .waitForFunction(
+    (total) => document.querySelectorAll(".pdf-page").length >= total,
+    totalPages,
+    { timeout: 15000 },
+  )
+  .catch(() => {});
 const perSlide = await page.evaluate(() => {
   const heads = Array.from(document.querySelectorAll(".pdf-page")).map(
     (p) => p.querySelector("h2")?.textContent.trim(),

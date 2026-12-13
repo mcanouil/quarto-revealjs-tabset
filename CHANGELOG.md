@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- fix: Treat `tabset-skip-pdf-clone="false"` as off.
+- fix: Treat `tabset-skip-pdf-clone="false"` as off. (#39)
 
 ## 1.7.0 (2026-12-02)
 
