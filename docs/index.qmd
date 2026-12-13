@@ -76,7 +76,7 @@ Quarto's `tabset-fragments` option does the same work, and the extension steps a
 The sample is one slide with a tabset of three tabs.
 The clip presses the right arrow key four times: the second tab opens, its two lines arrive one at a time, and the third tab opens.
 
-{{< clip assets/gallery/tabset-clip.mp4 poster=assets/gallery/tabset-poster.png loop >}}
+{{< clip assets/gallery/tabset-clip.mp4 poster=assets/gallery/tabset-poster.png autoplay loop >}}
 
 Each press of the arrow key reaches one state of the slide.
 
