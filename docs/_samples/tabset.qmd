@@ -1,0 +1,35 @@
+---
+pagetitle: "Tabset sample"
+format:
+  revealjs:
+    theme: default
+    controls: false
+    progress: false
+    slide-number: false
+    menu: false
+    transition: none
+revealjs-plugins:
+  - tabset
+filters:
+  - tabset
+---
+
+## Three ways to read a release {#tabs}
+
+::: {.panel-tabset}
+
+### Summary
+
+A short release with one new option and two fixes.
+
+### Changes
+
+[Adds the `tab-active` attribute.]{.fragment}
+
+[Fixes the order of the fragments.]{.fragment}
+
+### Upgrade
+
+Run `quarto update extension mcanouil/quarto-revealjs-tabset` and render again.
+
+:::
