@@ -29,7 +29,7 @@ async function inspect(browser, target) {
   await page.goto(url);
   await page.waitForFunction(() => window.Reveal?.isReady?.());
   const state = await page.evaluate(() => ({
-    triggers: document.querySelectorAll(".panel-tabset-fragment-trigger").length,
+    triggers: document.querySelectorAll(".revealjs-tabset-trigger").length,
     indexed: document.querySelectorAll("[data-fragment-index]").length,
     plugin: window.Reveal.hasPlugin("RevealJsTabset"),
   }));

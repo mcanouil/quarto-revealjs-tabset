@@ -1,0 +1,75 @@
+---
+title: "Class fixture"
+format:
+  revealjs:
+    pdf-separate-fragments: false
+    revealjs-plugins:
+      - tabset
+filters:
+  - tabset
+---
+
+## Slide 1
+
+::: {.panel-tabset .tabset-fragments}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 2
+
+::: {.panel-tabset}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 3
+
+::: {.panel-tabset .no-tabset-fragments tab-active="1"}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 4 {tabset-skip-pdf-clone="true"}
+
+::: {.panel-tabset .tabset-fragments}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::
+
+## Slide 5
+
+::: {.panel-tabset .tabset-fragments .no-tabset-fragments}
+
+### One
+
+First tab.
+
+### Two
+
+Second tab.
+:::

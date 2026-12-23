@@ -99,6 +99,8 @@ Quarto has a `tabset-fragments` option that does the same work.
 When it is on, the extension logs one line to the browser console and does nothing, so the two never step the same tabset twice.
 Remove the extension, or turn the option off, to choose one of them.
 
+When the option is off, the extension steps every tabset, also when one of them has the class `.tabset-fragments`.
+
 ## Limitations
 
 - RevealJS only.
