@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.7.1 (2026-12-23)
+
 - fix: Treat `tabset-skip-pdf-clone="false"` as off. (#39)
 - fix: Keep stepping every tabset when Quarto's `tabset-fragments` option is off and a tabset has the `.tabset-fragments` class.
 
