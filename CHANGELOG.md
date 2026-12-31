@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: A wrong option no longer stops a Quarto 2 build. Both versions now show a warning and write the page. (#44)
+
 ## 1.7.1 (2026-12-23)
 
 - fix: Treat `tabset-skip-pdf-clone="false"` as off. (#39)
